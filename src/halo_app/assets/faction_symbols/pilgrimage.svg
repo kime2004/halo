@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="26" stroke="#66D9C3" stroke-width="0.9" opacity="0.58"/>
+  <circle cx="32" cy="32" r="22" stroke="#66D9C3" stroke-width="1" stroke-dasharray="1 6" opacity="0.55"/>
+  <circle cx="32" cy="32" r="15" stroke="#66D9C3" stroke-width="0.8" opacity="0.60"/>
+
+  <line x1="32" y1="5"  x2="32" y2="7"  stroke="#66D9C3" stroke-width="1" stroke-linecap="round" opacity="0.45"/>
+  <line x1="32" y1="57" x2="32" y2="59" stroke="#66D9C3" stroke-width="1" stroke-linecap="round" opacity="0.45"/>
+  <line x1="5"  y1="32" x2="7"  y2="32" stroke="#66D9C3" stroke-width="1" stroke-linecap="round" opacity="0.45"/>
+  <line x1="57" y1="32" x2="59" y2="32" stroke="#66D9C3" stroke-width="1" stroke-linecap="round" opacity="0.45"/>
+
+  <line x1="40" y1="20" x2="22" y2="46" stroke="#C8FFF4" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
+
+  <polygon points="42,11 45.2,17 42,23 38.8,17" fill="none" stroke="#afffef" stroke-width="1.4" stroke-linejoin="round" opacity="1"/>
+  <polygon points="42,13.5 44.2,17 42,20.5 39.8,17" fill="#C8FFF4" opacity=".27"/>
+</svg>

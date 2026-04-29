@@ -1,0 +1,10 @@
+RIDIBatang.otf
+Source: https://ridicorp.com/ridibatang/
+File: https://ridicorp.com/wp-content/themes/ridicorp/css/font/RIDIBatang.otf
+License: SIL Open Font License 1.1, as stated by RIDI.
+
+Pretendard-Medium.otf
+Pretendard-SemiBold.otf
+Source: https://github.com/orioncactus/pretendard
+Files: https://github.com/orioncactus/pretendard/tree/main/packages/pretendard/dist/public/static
+License: SIL Open Font License 1.1.

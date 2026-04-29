@@ -1,0 +1,14 @@
+Faction symbol source notes
+===========================
+
+All four SVGs are custom Halo faction symbols built from or around lucide-static
+v1.11.0 source motifs. Lucide is licensed under ISC:
+https://lucide.dev/license
+
+- lex.svg (Faction.LEX): adapted from lucide icon "cuboid".
+- notary.svg (Faction.NOTARY): uses lucide icon "crosshair" as the sight motif.
+  lucide-static v1.11.0 does not include gun, pistol, or rifle icons, so the
+  firearm body was drawn in the same round-stroke vocabulary.
+- pilgrimage.svg (Faction.PILGRIMAGE): adapted from lucide icon "wand", reduced into a travel
+  staff rather than a magic wand.
+- reverie.svg (Faction.REVERIE): adapted from lucide icon "flower-2".
